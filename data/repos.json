@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-29T17:54:24Z",
+ "generatedAt": "2026-11-30T00:20:38Z",
  "user": "lunanoir21",
  "profile": {
-  "followers": 7,
+  "followers": 8,
   "publicRepos": 22,
   "joined": "2025-01-27T13:18:31Z"
  },
@@ -10,7 +10,7 @@
   {
    "name": "quickshell-dynamic-island",
    "description": "A monochrome Dynamic Island for Hyprland, built on Quickshell — MPRIS media with a cava-driven spectrum, timers and alarms, a pixel-art clock, and live mic/camera privacy indicators.",
-   "stars": 16,
+   "stars": 17,
    "forks": 0,
    "issues": 0,
    "language": "QML",
@@ -45,7 +45,7 @@
   {
    "name": "Life-os-project",
    "description": "An open-source, local-first personal life OS — habits, finance, notes, workouts, recipes & more. Built with Next.js 14 & TypeScript.",
-   "stars": 7,
+   "stars": 8,
    "forks": 4,
    "issues": 0,
    "language": "TypeScript",
@@ -70,7 +70,7 @@
   {
    "name": "flare-notch",
    "description": "An AI coding usage notch for Quickshell on Hyprland — Claude Code, Codex, Cursor, OpenCode, Antigravity and Kiro limits on the edge of the screen, inspired by Codenotch.",
-   "stars": 6,
+   "stars": 7,
    "forks": 1,
    "issues": 0,
    "language": "QML",
@@ -194,6 +194,58 @@
    "size": 726
   },
   {
+   "name": "obscura",
+   "description": "Thin OBS Studio control layer for Quickshell/Hyprland: bar pill, panel, shortcut",
+   "stars": 3,
+   "forks": 0,
+   "issues": 0,
+   "language": "QML",
+   "topics": [
+    "desktop-widget",
+    "hyprland",
+    "linux",
+    "obs",
+    "obs-studio",
+    "obs-websocket",
+    "pipewire",
+    "qml",
+    "qt6",
+    "quickshell",
+    "rust",
+    "screen-recorder",
+    "screen-recording",
+    "screencast",
+    "status-bar",
+    "wayland",
+    "xdg-desktop-portal"
+   ],
+   "license": "MIT",
+   "homepage": "https://lunanoir21.github.io/obscura/",
+   "created": "2026-10-08T19:37:18Z",
+   "pushed": "2026-10-11T11:13:03Z",
+   "size": 32202
+  },
+  {
+   "name": "dep-lens",
+   "description": "Scan dependencies across 9 ecosystems, classify licenses, score commercial-use risk, and browse results in a fast ASCII TUI. Rust core + Node.js/Ink wrapper.",
+   "stars": 2,
+   "forks": 0,
+   "issues": 0,
+   "language": "Rust",
+   "topics": [
+    "cli",
+    "cli-tool",
+    "pip",
+    "rust",
+    "tui"
+   ],
+   "license": "MIT",
+   "homepage": "https://lunanoir21.github.io/dep-lens/",
+   "created": "2026-06-11T23:39:19Z",
+   "pushed": "2026-10-11T11:12:45Z",
+   "size": 491
+  },
+  {
    "name": "desktop-widget-control",
    "description": "Live widgets for your Wayland desktop with a full editor: clocks, system monitors, music player, weather. One Quickshell config.",
    "stars": 2,
@@ -250,38 +302,6 @@
    "size": 1666
   },
   {
-   "name": "obscura",
-   "description": "Thin OBS Studio control layer for Quickshell/Hyprland: bar pill, panel, shortcut",
-   "stars": 2,
-   "forks": 0,
-   "issues": 0,
-   "language": "QML",
-   "topics": [
-    "desktop-widget",
-    "hyprland",
-    "linux",
-    "obs",
-    "obs-studio",
-    "obs-websocket",
-    "pipewire",
-    "qml",
-    "qt6",
-    "quickshell",
-    "rust",
-    "screen-recorder",
-    "screen-recording",
-    "screencast",
-    "status-bar",
-    "wayland",
-    "xdg-desktop-portal"
-   ],
-   "license": "MIT",
-   "homepage": "https://lunanoir21.github.io/obscura/",
-   "created": "2026-10-08T19:37:18Z",
-   "pushed": "2026-10-11T11:13:03Z",
-   "size": 32202
-  },
-  {
    "name": "quay-omarchy",
    "description": "Quay for Omarchy — a vertical, home-screen-style app launcher packaged as an Omarchy shell plugin",
    "stars": 2,
@@ -294,6 +314,38 @@
    "created": "2026-09-14T19:31:57Z",
    "pushed": "2026-10-11T11:13:08Z",
    "size": 529
+  },
+  {
+   "name": "spec-mockup-design",
+   "description": "Agent skill that makes AI agents design real UIs instead of AI slop: pan/zoom canvas, OKLCH palette generator, slop linter, one-command install for Claude Code, Codex, opencode, Gemini, Cursor and more.",
+   "stars": 2,
+   "forks": 0,
+   "issues": 0,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-design",
+    "claude-code",
+    "codex",
+    "cursor",
+    "design-tokens",
+    "gemini-cli",
+    "infinite-canvas",
+    "llm",
+    "mockup",
+    "oklch",
+    "opencode",
+    "prototyping",
+    "skill-md",
+    "ui-design",
+    "wcag"
+   ],
+   "license": "MIT",
+   "homepage": "https://lunanoir21.github.io/spec-mockup-design/",
+   "created": "2026-10-13T16:56:39Z",
+   "pushed": "2026-10-13T17:42:53Z",
+   "size": 1378
   },
   {
    "name": "tally-omarchy",
@@ -334,26 +386,6 @@
    "created": "2026-06-14T20:51:16Z",
    "pushed": "2026-10-11T11:12:40Z",
    "size": 977
-  },
-  {
-   "name": "dep-lens",
-   "description": "Scan dependencies across 9 ecosystems, classify licenses, score commercial-use risk, and browse results in a fast ASCII TUI. Rust core + Node.js/Ink wrapper.",
-   "stars": 1,
-   "forks": 0,
-   "issues": 0,
-   "language": "Rust",
-   "topics": [
-    "cli",
-    "cli-tool",
-    "pip",
-    "rust",
-    "tui"
-   ],
-   "license": "MIT",
-   "homepage": "https://lunanoir21.github.io/dep-lens/",
-   "created": "2026-06-11T23:39:19Z",
-   "pushed": "2026-10-11T11:12:45Z",
-   "size": 491
   },
   {
    "name": "hypr-connect",
@@ -410,38 +442,6 @@
    "size": 681
   },
   {
-   "name": "spec-mockup-design",
-   "description": "Agent skill that makes AI agents design real UIs instead of AI slop: pan/zoom canvas, OKLCH palette generator, slop linter, one-command install for Claude Code, Codex, opencode, Gemini, Cursor and more.",
-   "stars": 1,
-   "forks": 0,
-   "issues": 0,
-   "language": "Python",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "ai-design",
-    "claude-code",
-    "codex",
-    "cursor",
-    "design-tokens",
-    "gemini-cli",
-    "infinite-canvas",
-    "llm",
-    "mockup",
-    "oklch",
-    "opencode",
-    "prototyping",
-    "skill-md",
-    "ui-design",
-    "wcag"
-   ],
-   "license": "MIT",
-   "homepage": "https://lunanoir21.github.io/spec-mockup-design/",
-   "created": "2026-10-13T16:56:39Z",
-   "pushed": "2026-10-13T17:42:53Z",
-   "size": 1378
-  },
-  {
    "name": "inktype",
    "description": "Free, open-source typing practice through real books — Project Gutenberg, Turkish Vikikaynak, effects, themes, stats. Vibe-coded.",
    "stars": 0,
@@ -482,8 +482,8 @@
    "license": "MIT",
    "homepage": "https://lunanoir21.github.io/lunanoir21/",
    "created": "2026-06-13T23:40:42Z",
-   "pushed": "2026-11-29T07:31:09Z",
-   "size": 645
+   "pushed": "2026-11-29T17:54:32Z",
+   "size": 649
   },
   {
    "name": "lunanoir21.github.io",
