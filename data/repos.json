@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T14:54:21Z",
+ "generatedAt": "2026-12-04T22:31:32Z",
  "user": "lunanoir21",
  "profile": {
   "followers": 8,
@@ -10,7 +10,7 @@
   {
    "name": "quickshell-dynamic-island",
    "description": "A monochrome Dynamic Island for Hyprland, built on Quickshell — MPRIS media with a cava-driven spectrum, timers and alarms, a pixel-art clock, and live mic/camera privacy indicators.",
-   "stars": 18,
+   "stars": 19,
    "forks": 0,
    "issues": 0,
    "language": "QML",
@@ -43,34 +43,9 @@
    "size": 8737
   },
   {
-   "name": "Life-os-project",
-   "description": "An open-source, local-first personal life OS — habits, finance, notes, workouts, recipes & more. Built with Next.js 14 & TypeScript.",
-   "stars": 8,
-   "forks": 4,
-   "issues": 0,
-   "language": "TypeScript",
-   "topics": [
-    "life",
-    "life-os",
-    "local-first",
-    "open-source",
-    "opensource-projects",
-    "personal-dashboard",
-    "react",
-    "security",
-    "self-hosted",
-    "tauri"
-   ],
-   "license": "MIT",
-   "homepage": "https://lunanoir21.github.io/Life-os-project/",
-   "created": "2026-06-03T12:31:00Z",
-   "pushed": "2026-10-11T11:12:58Z",
-   "size": 1595
-  },
-  {
    "name": "flare-notch",
    "description": "An AI coding usage notch for Quickshell on Hyprland — Claude Code, Codex, Cursor, OpenCode, Antigravity and Kiro limits on the edge of the screen, inspired by Codenotch.",
-   "stars": 7,
+   "stars": 8,
    "forks": 1,
    "issues": 0,
    "language": "QML",
@@ -99,9 +74,34 @@
    "size": 9554
   },
   {
+   "name": "Life-os-project",
+   "description": "An open-source, local-first personal life OS — habits, finance, notes, workouts, recipes & more. Built with Next.js 14 & TypeScript.",
+   "stars": 8,
+   "forks": 4,
+   "issues": 0,
+   "language": "TypeScript",
+   "topics": [
+    "life",
+    "life-os",
+    "local-first",
+    "open-source",
+    "opensource-projects",
+    "personal-dashboard",
+    "react",
+    "security",
+    "self-hosted",
+    "tauri"
+   ],
+   "license": "MIT",
+   "homepage": "https://lunanoir21.github.io/Life-os-project/",
+   "created": "2026-06-03T12:31:00Z",
+   "pushed": "2026-10-11T11:12:58Z",
+   "size": 1595
+  },
+  {
    "name": "quickshell-quay",
    "description": "A vertical, home-screen-style app launcher for Quickshell — pinned apps, folders and live window previews in one rail that moves one row per wheel notch.",
-   "stars": 6,
+   "stars": 7,
    "forks": 0,
    "issues": 0,
    "language": "QML",
@@ -226,6 +226,41 @@
    "size": 32202
   },
   {
+   "name": "quay-omarchy",
+   "description": "Quay for Omarchy — a vertical, home-screen-style app launcher packaged as an Omarchy shell plugin",
+   "stars": 3,
+   "forks": 0,
+   "issues": 0,
+   "language": "QML",
+   "topics": [],
+   "license": "NOASSERTION",
+   "homepage": "",
+   "created": "2026-09-14T19:31:57Z",
+   "pushed": "2026-10-11T11:13:08Z",
+   "size": 529
+  },
+  {
+   "name": "tally-omarchy",
+   "description": "Tally Screen Time as an Omarchy shell plugin — thin packaging around lunanoir21/tally-screentime",
+   "stars": 3,
+   "forks": 0,
+   "issues": 0,
+   "language": "QML",
+   "topics": [
+    "hyprland",
+    "omarchy",
+    "omarchy-plugin",
+    "qml",
+    "quickshell",
+    "screen-time"
+   ],
+   "license": "MIT",
+   "homepage": "https://lunanoir21.github.io/tally-screentime/",
+   "created": "2026-09-29T20:31:19Z",
+   "pushed": "2026-10-11T11:13:19Z",
+   "size": 776
+  },
+  {
    "name": "dep-lens",
    "description": "Scan dependencies across 9 ecosystems, classify licenses, score commercial-use risk, and browse results in a fast ASCII TUI. Rust core + Node.js/Ink wrapper.",
    "stars": 2,
@@ -302,18 +337,24 @@
    "size": 1666
   },
   {
-   "name": "quay-omarchy",
-   "description": "Quay for Omarchy — a vertical, home-screen-style app launcher packaged as an Omarchy shell plugin",
+   "name": "scribe-omarchy",
+   "description": "Scribe packaged as an Omarchy shell plugin: select and copy text from anywhere on the screen, like Google Lens",
    "stars": 2,
    "forks": 0,
-   "issues": 0,
+   "issues": 1,
    "language": "QML",
-   "topics": [],
-   "license": "NOASSERTION",
-   "homepage": "",
-   "created": "2026-09-14T19:31:57Z",
-   "pushed": "2026-10-11T11:13:08Z",
-   "size": 529
+   "topics": [
+    "hyprland",
+    "ocr",
+    "omarchy",
+    "quickshell",
+    "wayland"
+   ],
+   "license": "MIT",
+   "homepage": "https://lunanoir21.github.io/scribe/",
+   "created": "2026-10-06T10:57:24Z",
+   "pushed": "2026-10-11T11:13:14Z",
+   "size": 681
   },
   {
    "name": "spec-mockup-design",
@@ -346,27 +387,6 @@
    "created": "2026-10-13T16:56:39Z",
    "pushed": "2026-10-13T17:42:53Z",
    "size": 1378
-  },
-  {
-   "name": "tally-omarchy",
-   "description": "Tally Screen Time as an Omarchy shell plugin — thin packaging around lunanoir21/tally-screentime",
-   "stars": 2,
-   "forks": 0,
-   "issues": 0,
-   "language": "QML",
-   "topics": [
-    "hyprland",
-    "omarchy",
-    "omarchy-plugin",
-    "qml",
-    "quickshell",
-    "screen-time"
-   ],
-   "license": "MIT",
-   "homepage": "https://lunanoir21.github.io/tally-screentime/",
-   "created": "2026-09-29T20:31:19Z",
-   "pushed": "2026-10-11T11:13:19Z",
-   "size": 776
   },
   {
    "name": "aurguard-project",
@@ -422,26 +442,6 @@
    "size": 3600
   },
   {
-   "name": "scribe-omarchy",
-   "description": "Scribe packaged as an Omarchy shell plugin: select and copy text from anywhere on the screen, like Google Lens",
-   "stars": 1,
-   "forks": 0,
-   "issues": 1,
-   "language": "QML",
-   "topics": [
-    "hyprland",
-    "ocr",
-    "omarchy",
-    "quickshell",
-    "wayland"
-   ],
-   "license": "MIT",
-   "homepage": "https://lunanoir21.github.io/scribe/",
-   "created": "2026-10-06T10:57:24Z",
-   "pushed": "2026-10-11T11:13:14Z",
-   "size": 681
-  },
-  {
    "name": "inktype",
    "description": "Free, open-source typing practice through real books — Project Gutenberg, Turkish Vikikaynak, effects, themes, stats. Vibe-coded.",
    "stars": 0,
@@ -482,8 +482,8 @@
    "license": "MIT",
    "homepage": "https://lunanoir21.github.io/lunanoir21/",
    "created": "2026-06-13T23:40:42Z",
-   "pushed": "2026-12-04T04:21:41Z",
-   "size": 680
+   "pushed": "2026-12-04T14:54:28Z",
+   "size": 682
   },
   {
    "name": "lunanoir21.github.io",
