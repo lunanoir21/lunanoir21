@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T08:35:06Z",
+ "generatedAt": "2026-12-07T22:55:31Z",
  "user": "lunanoir21",
  "profile": {
   "followers": 8,
@@ -11,7 +11,7 @@
    "name": "quickshell-dynamic-island",
    "description": "A monochrome Dynamic Island for Hyprland, built on Quickshell — MPRIS media with a cava-driven spectrum, timers and alarms, a pixel-art clock, and live mic/camera privacy indicators.",
    "stars": 19,
-   "forks": 0,
+   "forks": 1,
    "issues": 0,
    "language": "QML",
    "topics": [
@@ -180,6 +180,39 @@
    "size": 1279
   },
   {
+   "name": "desktop-widget-control",
+   "description": "Live widgets for your Wayland desktop with a full editor: clocks, system monitors, music player, weather. One Quickshell config.",
+   "stars": 3,
+   "forks": 0,
+   "issues": 0,
+   "language": "QML",
+   "topics": [
+    "cava",
+    "clock",
+    "customization",
+    "desktop-widget",
+    "desktop-widgets",
+    "hyprland",
+    "linux",
+    "mpris",
+    "niri",
+    "omarchy",
+    "qml",
+    "quickshell",
+    "rice",
+    "sway",
+    "system-monitor",
+    "unixporn",
+    "wayland",
+    "widgets"
+   ],
+   "license": "NOASSERTION",
+   "homepage": "https://lunanoir21.github.io/desktop-widget-control/",
+   "created": "2026-09-30T20:38:15Z",
+   "pushed": "2026-10-11T11:12:47Z",
+   "size": 11225
+  },
+  {
    "name": "flare-omarchy",
    "description": "Flare packaged as an Omarchy shell plugin — an AI usage notch for Claude Code, Codex, OpenCode, Cursor, Antigravity and Kiro",
    "stars": 3,
@@ -279,39 +312,6 @@
    "created": "2026-06-11T23:39:19Z",
    "pushed": "2026-10-11T11:12:45Z",
    "size": 491
-  },
-  {
-   "name": "desktop-widget-control",
-   "description": "Live widgets for your Wayland desktop with a full editor: clocks, system monitors, music player, weather. One Quickshell config.",
-   "stars": 2,
-   "forks": 0,
-   "issues": 0,
-   "language": "QML",
-   "topics": [
-    "cava",
-    "clock",
-    "customization",
-    "desktop-widget",
-    "desktop-widgets",
-    "hyprland",
-    "linux",
-    "mpris",
-    "niri",
-    "omarchy",
-    "qml",
-    "quickshell",
-    "rice",
-    "sway",
-    "system-monitor",
-    "unixporn",
-    "wayland",
-    "widgets"
-   ],
-   "license": "NOASSERTION",
-   "homepage": "https://lunanoir21.github.io/desktop-widget-control/",
-   "created": "2026-09-30T20:38:15Z",
-   "pushed": "2026-10-11T11:12:47Z",
-   "size": 11225
   },
   {
    "name": "desktop-widget-control-omarchy",
@@ -482,8 +482,8 @@
    "license": "MIT",
    "homepage": "https://lunanoir21.github.io/lunanoir21/",
    "created": "2026-06-13T23:40:42Z",
-   "pushed": "2026-12-07T00:17:07Z",
-   "size": 486
+   "pushed": "2026-12-07T08:35:15Z",
+   "size": 487
   },
   {
    "name": "lunanoir21.github.io",
