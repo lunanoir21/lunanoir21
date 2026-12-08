@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T10:57:38Z",
+ "generatedAt": "2026-12-08T23:35:21Z",
  "user": "lunanoir21",
  "profile": {
   "followers": 8,
@@ -166,24 +166,10 @@
    "size": 2167
   },
   {
-   "name": "dynamic-island-omarchy",
-   "description": "Dynamic Island packaged as an Omarchy shell plugin",
-   "stars": 4,
-   "forks": 0,
-   "issues": 0,
-   "language": "QML",
-   "topics": [],
-   "license": "NOASSERTION",
-   "homepage": "",
-   "created": "2026-09-22T23:52:47Z",
-   "pushed": "2026-10-11T11:12:50Z",
-   "size": 1279
-  },
-  {
    "name": "desktop-widget-control",
    "description": "Live widgets for your Wayland desktop with a full editor: clocks, system monitors, music player, weather. One Quickshell config.",
-   "stars": 3,
-   "forks": 0,
+   "stars": 4,
+   "forks": 1,
    "issues": 0,
    "language": "QML",
    "topics": [
@@ -211,6 +197,20 @@
    "created": "2026-09-30T20:38:15Z",
    "pushed": "2026-10-11T11:12:47Z",
    "size": 11225
+  },
+  {
+   "name": "dynamic-island-omarchy",
+   "description": "Dynamic Island packaged as an Omarchy shell plugin",
+   "stars": 4,
+   "forks": 0,
+   "issues": 0,
+   "language": "QML",
+   "topics": [],
+   "license": "NOASSERTION",
+   "homepage": "",
+   "created": "2026-09-22T23:52:47Z",
+   "pushed": "2026-10-11T11:12:50Z",
+   "size": 1279
   },
   {
    "name": "flare-omarchy",
@@ -482,8 +482,8 @@
    "license": "MIT",
    "homepage": "https://lunanoir21.github.io/lunanoir21/",
    "created": "2026-06-13T23:40:42Z",
-   "pushed": "2026-12-07T22:55:42Z",
-   "size": 492
+   "pushed": "2026-12-08T10:57:46Z",
+   "size": 497
   },
   {
    "name": "lunanoir21.github.io",
