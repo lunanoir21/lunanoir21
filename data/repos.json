@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T01:52:01Z",
+ "generatedAt": "2026-12-15T23:12:41Z",
  "user": "lunanoir21",
  "profile": {
   "followers": 8,
@@ -11,7 +11,7 @@
    "name": "quickshell-dynamic-island",
    "description": "A monochrome Dynamic Island for Hyprland, built on Quickshell — MPRIS media with a cava-driven spectrum, timers and alarms, a pixel-art clock, and live mic/camera privacy indicators.",
    "stars": 19,
-   "forks": 1,
+   "forks": 2,
    "issues": 0,
    "language": "QML",
    "topics": [
@@ -482,8 +482,8 @@
    "license": "MIT",
    "homepage": "https://lunanoir21.github.io/lunanoir21/",
    "created": "2026-06-13T23:40:42Z",
-   "pushed": "2026-12-14T05:41:33Z",
-   "size": 529
+   "pushed": "2026-12-15T01:52:07Z",
+   "size": 533
   },
   {
    "name": "lunanoir21.github.io",
