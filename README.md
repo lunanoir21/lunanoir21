@@ -13,7 +13,7 @@
 
 **I'm not a developer.** I make tools and small projects together with AI, and I publish them so anyone curious can use them, learn from them or make them better. I decide what to build and how it should feel, then I run it, review it and fix what's wrong. Every project says openly that it was built with AI.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="78 stars across 22 public repos" src="assets/stats-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img alt="77 stars across 22 public repos" src="assets/stats-light.svg"></picture>
 
 ## What I've made
 
@@ -70,4 +70,4 @@ Yapay zekâ kullanarak proje ve araçlar yapan biriyim. **Yazılımcı değilim*
 
 </details>
 
-<sub>This page refreshes itself every few hours with GitHub Actions: stars, releases and the gallery all come from the repos. Last refresh: 2026-12-15.</sub>
+<sub>This page refreshes itself every few hours with GitHub Actions: stars, releases and the gallery all come from the repos. Last refresh: 2026-12-16.</sub>
