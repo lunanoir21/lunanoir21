@@ -35,7 +35,7 @@
 | [desktop-widget-control-omarchy](https://github.com/lunanoir21/desktop-widget-control-omarchy/releases/tag/v0.2.0) | `v0.2.0` | 2 months ago | Desktop Widget Control 0.2.0 packaged for Omarchy: adds the AI limits widget (Claude and Codex 5-hour and weekly limits as twin rings or LED dots), bounded network reads, and the first-run tour's s… |
 | [Tally](https://github.com/lunanoir21/tally-screentime/releases/tag/v0.1.0) | `v0.1.0` | 2 months ago | First release. Counts what has focus, and nothing else. Focused-window time per app and per day, with hourly buckets, session counts and the longest uninterrupted run; when you go idle the minutes… |
 | [Flare Notch](https://github.com/lunanoir21/flare-notch/releases/tag/v1.1.0) | `v1.1.0` | 2 months ago | A first-run setup wizard: the settings window used to open straight onto the normal tabs, with no path to change the language or say which providers to draw before the widget just started drawing a… |
-| [Inktype](https://github.com/lunanoir21/inktype/releases/tag/v0.1.0) | `v0.1.0` | 2 months ago | The first release of Inktype — free, open-source typing practice through real books. Typing console in the spirit of typelit: centred current line, nine glyph-accurate cursor shapes, pause/restart… |
+| [Inktype](https://github.com/lunanoir21/inktype/releases/tag/v0.1.0) | `v0.1.0` | 3 months ago | The first release of Inktype — free, open-source typing practice through real books. Typing console in the spirit of typelit: centred current line, nine glyph-accurate cursor shapes, pause/restart… |
 
 ## Running Omarchy?
 
@@ -70,4 +70,4 @@ Yapay zekâ kullanarak proje ve araçlar yapan biriyim. **Yazılımcı değilim*
 
 </details>
 
-<sub>This page refreshes itself every few hours with GitHub Actions: stars, releases and the gallery all come from the repos. Last refresh: 2026-12-23.</sub>
+<sub>This page refreshes itself every few hours with GitHub Actions: stars, releases and the gallery all come from the repos. Last refresh: 2026-12-24.</sub>
