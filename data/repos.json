@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:53:11Z",
+ "generatedAt": "2026-12-27T05:49:56Z",
  "user": "lunanoir21",
  "profile": {
   "followers": 8,
@@ -133,6 +133,39 @@
    "size": 3265
   },
   {
+   "name": "desktop-widget-control",
+   "description": "Live widgets for your Wayland desktop with a full editor: clocks, system monitors, music player, weather. One Quickshell config.",
+   "stars": 5,
+   "forks": 1,
+   "issues": 1,
+   "language": "QML",
+   "topics": [
+    "cava",
+    "clock",
+    "customization",
+    "desktop-widget",
+    "desktop-widgets",
+    "hyprland",
+    "linux",
+    "mpris",
+    "niri",
+    "omarchy",
+    "qml",
+    "quickshell",
+    "rice",
+    "sway",
+    "system-monitor",
+    "unixporn",
+    "wayland",
+    "widgets"
+   ],
+   "license": "NOASSERTION",
+   "homepage": "https://lunanoir21.github.io/desktop-widget-control/",
+   "created": "2026-09-30T20:38:15Z",
+   "pushed": "2026-10-11T11:12:47Z",
+   "size": 11225
+  },
+  {
    "name": "tally-screentime",
    "description": "Screen time for Quickshell on Hyprland: a pill on your bar and a card under it, with PNG, PDF and interactive HTML reports.",
    "stars": 5,
@@ -164,39 +197,6 @@
    "created": "2026-09-29T19:42:48Z",
    "pushed": "2026-10-11T11:13:21Z",
    "size": 2167
-  },
-  {
-   "name": "desktop-widget-control",
-   "description": "Live widgets for your Wayland desktop with a full editor: clocks, system monitors, music player, weather. One Quickshell config.",
-   "stars": 4,
-   "forks": 1,
-   "issues": 0,
-   "language": "QML",
-   "topics": [
-    "cava",
-    "clock",
-    "customization",
-    "desktop-widget",
-    "desktop-widgets",
-    "hyprland",
-    "linux",
-    "mpris",
-    "niri",
-    "omarchy",
-    "qml",
-    "quickshell",
-    "rice",
-    "sway",
-    "system-monitor",
-    "unixporn",
-    "wayland",
-    "widgets"
-   ],
-   "license": "NOASSERTION",
-   "homepage": "https://lunanoir21.github.io/desktop-widget-control/",
-   "created": "2026-09-30T20:38:15Z",
-   "pushed": "2026-10-11T11:12:47Z",
-   "size": 11225
   },
   {
    "name": "dynamic-island-omarchy",
@@ -482,8 +482,8 @@
    "license": "MIT",
    "homepage": "https://lunanoir21.github.io/lunanoir21/",
    "created": "2026-06-13T23:40:42Z",
-   "pushed": "2026-12-26T17:41:22Z",
-   "size": 501
+   "pushed": "2026-12-26T21:53:19Z",
+   "size": 505
   },
   {
    "name": "lunanoir21.github.io",
