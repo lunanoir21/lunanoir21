@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T19:49:40Z",
+ "generatedAt": "2026-12-28T01:10:24Z",
  "user": "lunanoir21",
  "profile": {
   "followers": 8,
@@ -137,7 +137,7 @@
    "description": "Live widgets for your Wayland desktop with a full editor: clocks, system monitors, music player, weather. One Quickshell config.",
    "stars": 5,
    "forks": 1,
-   "issues": 1,
+   "issues": 0,
    "language": "QML",
    "topics": [
     "cava",
@@ -482,8 +482,8 @@
    "license": "MIT",
    "homepage": "https://lunanoir21.github.io/lunanoir21/",
    "created": "2026-06-13T23:40:42Z",
-   "pushed": "2026-12-27T13:23:49Z",
-   "size": 510
+   "pushed": "2026-12-27T19:49:48Z",
+   "size": 516
   },
   {
    "name": "lunanoir21.github.io",
