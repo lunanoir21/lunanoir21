@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T23:39:33Z",
+ "generatedAt": "2026-12-31T06:27:42Z",
  "user": "lunanoir21",
  "profile": {
   "followers": 8,
@@ -76,7 +76,7 @@
   {
    "name": "Life-os-project",
    "description": "An open-source, local-first personal life OS — habits, finance, notes, workouts, recipes & more. Built with Next.js 14 & TypeScript.",
-   "stars": 8,
+   "stars": 7,
    "forks": 4,
    "issues": 0,
    "language": "TypeScript",
@@ -482,8 +482,8 @@
    "license": "MIT",
    "homepage": "https://lunanoir21.github.io/lunanoir21/",
    "created": "2026-06-13T23:40:42Z",
-   "pushed": "2026-12-30T17:02:33Z",
-   "size": 542
+   "pushed": "2026-12-30T23:39:40Z",
+   "size": 543
   },
   {
    "name": "lunanoir21.github.io",
